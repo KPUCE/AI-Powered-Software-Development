@@ -8,6 +8,8 @@
 * [AI시대의 SW 개발자 학습 전략] (https://github.com/KPUCE/AI-Powered-Software-Development/blob/main/AI%EC%8B%9C%EB%8C%80%EC%9D%98SW%EA%B0%9C%EB%B0%9C%EC%9E%90%ED%95%99%EC%8A%B5%EC%A0%84%EB%9E%B5(%EC%A0%84%EA%B4%91%EC%9D%BC20260104).pdf)
 * [AI를 활용한 소프트웨어 개발방법론] (https://github.com/KPUCE/AI-Powered-Software-Development/blob/main/AI%EB%A5%BC%ED%99%9C%EC%9A%A9%ED%95%9C%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B0%9C%EB%B0%9C%EB%B0%A9%EB%B2%95%EB%A1%A0(%EC%A0%84%EA%B4%91%EC%9D%BC20250929).pdf)
 
+* [터미널 멀티프렉서와 ADE(Agentic Develpoment Environment)] (https://github.com/KPUCE/AI-Powered-Software-Development/blob/main/%ED%84%B0%EB%AF%B8%EB%84%90%20%EB%A9%80%ED%8B%B0%ED%94%8C%EB%A0%89%EC%84%9C%EC%99%80%20ADE%20tmux%20%C2%B7%20cmux%20%C2%B7%20Herdr%20%C2%B7%20Orca%20%C2%B7%20Paseo.pdf)
+
 ### 1.2 AI의 특징
 * AI는 아주 그럴듯한 결과를 매우 빠른 시간안에 생성해준다.
 * AI는 환각(hallucination) 문제를 발생시키며, 모르는 것을 모른다고를 잘 하지 않는다.
